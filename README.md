@@ -2,6 +2,8 @@
 
 Raw AdMapix ad creative data for MCP-compatible agents.
 
+Official website: [AdMapix](https://www.admapix.com)
+
 AdMapix MCP lets an agent search competitor ad creatives and receive structured JSON data from the AdMapix API. Presentation and analysis workflows are out of scope.
 
 ## Features
