@@ -1,4 +1,6 @@
 # AdMapix MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fly0pants-admapix-494652cd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fly0pants-admapix-494652cd)
+
 
 面向 MCP 智能体的 AdMapix 广告素材原始数据接口。
 
