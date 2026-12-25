@@ -29,7 +29,12 @@ async def search_creatives(
     country_ids: list[str] | None = None,
     trade_level1: list[str] | None = None,
 ) -> dict:
-    """Search AdMapix advertising creatives and return raw data."""
+    """Search AdMapix advertising creatives and return raw data.
+
+    For playable ads pass creative_team=["001"] (requires a Pro plan). Each result carries
+    the HTML file in playHtmlUrl; when the HTML is needed, download it
+    following redirects.
+    """
     sort_field = str(sort_field)
     sort_rule = str(sort_rule).lower()
 

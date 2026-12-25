@@ -35,6 +35,7 @@ async def search_creatives(
     Args:
         keyword: Search keyword, such as app name, ad copy, or advertiser.
         creative_team: Creative type codes, e.g. ["100"] image, ["010"] video, ["001"] playable.
+            Playable results carry the HTML file in playHtmlUrl (follow redirects); requires a Pro plan.
         start_date: Start date in YYYY-MM-DD format.
         end_date: End date in YYYY-MM-DD format.
         page: Page number, starting from 1.
